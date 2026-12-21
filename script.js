@@ -1,7 +1,7 @@
 // Portfolio content configuration. Add real screenshots and links as you upload projects.
 const profile = {
   github: "https://github.com/Kavinduvasuka",
-  email: "",
+  email: "kavinduvasuka@gmail.com",
   linkedin: "",
   resume: ""
 };
