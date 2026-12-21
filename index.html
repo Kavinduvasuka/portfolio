@@ -14,7 +14,14 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="is-loading">
+<div class="page-loader" id="page-loader" role="status" aria-label="Loading portfolio">
+  <div class="loader-mark">KV<span>.</span></div>
+  <div class="loader-track"><span></span></div>
+  <p>CRAFTING DIGITAL EXPERIENCES</p>
+  <span class="loader-count" id="loader-count">00</span>
+</div>
+<div class="scroll-progress" id="scroll-progress"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="nav wrap" aria-label="Main navigation">
