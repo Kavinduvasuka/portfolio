@@ -1,25 +1,52 @@
-# Kavindu Vasuka — portfolio
-Static website, no dependencies or build step. Open index.html locally.
+# Kavindu Vasuka — Portfolio
 
-## Personalize before publishing
-- Edit profile at the top of script.js: email, LinkedIn URL, GitHub URL and resume path (e.g. assets/cv.pdf). Empty fields are hidden.
-- Add your CV and actual screenshots into assets/. Set each project's image property to its relative path (e.g. assets/fixflow.png). The current project covers are abstract typography, not actual screenshots.
-- Verify project roles, technologies, descriptions, education, and the voting URL. Add public project links if available; avoid publishing private contestant data or credentials.
-- Edit index.html to update biography and skills. No photo is required; the hero uses a monogram.
+A responsive personal portfolio built with HTML, CSS and vanilla JavaScript. Designed for GitHub Pages with no build step or package installation required.
 
-## GitHub Pages
-1. Create a public GitHub repository named portfolio (or YOUR-USERNAME.github.io for a root website).
-2. Upload the CONTENTS of this folder, not the folder itself, to the main branch.
-3. In repository Settings > Pages, select Deploy from a branch, main, / (root), and Save.
-4. After deployment, use the website URL shown in Settings > Pages. For portfolio it is usually https://YOUR-USERNAME.github.io/portfolio/.
+## Sections
+- Hero and personal introduction
+- About
+- Education and qualifications
+- Filterable technical project case studies
+- Creative studio / graphic design gallery
+- Technical and professional skills
+- Experience and leadership
+- Contact and social links
 
-Alternatively from PowerShell in this folder:
-```
-git init
-git add .
-git commit -m "Create portfolio website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/portfolio.git
-git push -u origin main
-```
-Use an empty GitHub repository for these commands. GitHub authentication may be requested.
+## Add your content
+
+### Project screenshots
+1. Put screenshots in `assets/projects/`.
+2. Open `script.js`.
+3. Find the matching project object in the `projects` array.
+4. Set its `image` property, for example: `image: "assets/projects/fixflow-dashboard.png"`.
+5. Add the exact project role, technologies, source repository and live demo links.
+
+### Graphic designs
+Add original design images under `assets/designs/`. Replace the placeholder elements in the Creative Studio section of `index.html` with image cards and descriptive alt text. Keep high-resolution originals locally and use optimized web images for the site.
+
+### Profile links and CV
+Edit the `profile` object at the top of `script.js`:
+- `email`
+- `linkedin`
+- `github`
+- `resume` (for example `assets/Kavindu-Vasuka-CV.pdf`)
+
+### Certificates
+Add certificate previews to `assets/certificates/` when ready. Include only qualifications that can be accurately represented and verified.
+
+## Run locally
+Open `index.html` in a browser. No build command is required.
+
+## Deploy with GitHub Pages
+The repository is configured for a static GitHub Pages workflow:
+1. Open repository Settings → Pages.
+2. Select **Deploy from a branch**.
+3. Select **main** and **/(root)**.
+4. Save and wait for deployment.
+
+Website: https://kavinduvasuka.github.io/portfolio/
+
+## Notes
+- Do not publish passwords, API secrets, private member data or confidential project material.
+- Replace placeholder descriptions and project images with verified project information before using the site as a formal job application portfolio.
+- Check mobile layout, keyboard navigation, links and image loading after adding content.
