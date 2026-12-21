@@ -71,3 +71,114 @@ body:before{background:radial-gradient(ellipse at 5% 85%,#00dce933 0,transparent
 @media(max-width:680px){.profile-frame{width:68%;height:70%}.profile-photo{object-position:50% 23%}}
 
 .profile-frame{position:relative;z-index:2;width:68%;height:76%;display:grid;place-items:center;clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%);background:linear-gradient(145deg,#00f0f0,#00a9c2);filter:drop-shadow(0 0 20px #00e5ef);overflow:hidden}.profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 18%;clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%);transform:scale(1.08)}.hero-visual:before,.hero-visual:after{display:none!important}.hero-visual{overflow:hidden}.hero-visual .visual-grid,.hero-visual .visual-ring{z-index:0}.hero-visual .visual-caption,.hero-visual .visual-index{z-index:3}
+
+
+/* Refined portrait presentation — replaces the oversized geometric placeholder */
+.hero-visual{
+  isolation:isolate;
+  overflow:hidden;
+  aspect-ratio: .92 / 1;
+  border:1px solid rgba(0,229,239,.28);
+  border-radius:30px;
+  background:
+    radial-gradient(ellipse at 72% 18%,rgba(0,229,239,.18),transparent 38%),
+    radial-gradient(ellipse at 20% 90%,rgba(0,150,180,.14),transparent 42%),
+    linear-gradient(145deg,#172b38 0%,#111a25 62%,#10151d 100%);
+  box-shadow:0 28px 80px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.07);
+}
+.hero-visual:before{
+  content:"";
+  position:absolute;
+  inset:7%;
+  z-index:0;
+  width:auto;
+  height:auto;
+  transform:none;
+  clip-path:none;
+  opacity:1;
+  background:
+    linear-gradient(rgba(0,229,239,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,229,239,.07) 1px,transparent 1px);
+  background-size:34px 34px;
+  border:1px solid rgba(0,229,239,.15);
+  border-radius:22px;
+  filter:none;
+  pointer-events:none;
+}
+.hero-visual:after{
+  content:"";
+  display:block!important;
+  position:absolute;
+  z-index:1;
+  width:68%;
+  height:82%;
+  left:16%;
+  top:9%;
+  border-radius:48% 48% 22px 22px;
+  border:1px solid rgba(0,229,239,.42);
+  background:linear-gradient(180deg,rgba(0,229,239,.12),rgba(0,229,239,0) 35%);
+  clip-path:none;
+  pointer-events:none;
+}
+.profile-frame{
+  position:absolute;
+  z-index:2;
+  left:17%;
+  top:10%;
+  width:66%;
+  height:80%;
+  display:block;
+  overflow:hidden;
+  clip-path:none;
+  border-radius:46% 46% 18px 18px;
+  border:1px solid rgba(0,229,239,.62);
+  background:linear-gradient(145deg,#244454,#101923);
+  filter:none;
+  transform:none;
+  box-shadow:0 18px 50px rgba(0,0,0,.42),0 0 34px rgba(0,229,239,.13);
+}
+.profile-photo{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 20%;
+  clip-path:none;
+  transform:scale(1.015);
+  filter:contrast(1.04) saturate(.94);
+  transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s;
+}
+.hero-visual:hover .profile-photo{transform:scale(1.055);filter:contrast(1.06) saturate(1.04)}
+.hero-visual .visual-grid,.hero-visual .visual-ring{display:none}
+.hero-visual .visual-caption{
+  z-index:4;
+  left:50%;
+  bottom:18px;
+  transform:translateX(-50%);
+  width:max-content;
+  max-width:90%;
+  padding:8px 13px;
+  border:1px solid rgba(0,229,239,.25);
+  border-radius:999px;
+  background:rgba(10,20,29,.76);
+  color:#d8fbff;
+  font-size:9px;
+  letter-spacing:1.7px;
+  backdrop-filter:blur(12px);
+}
+.hero-visual .visual-index{
+  z-index:4;
+  top:22px;
+  right:22px;
+  padding:7px 10px;
+  border:1px solid rgba(0,229,239,.22);
+  border-radius:999px;
+  background:rgba(10,20,29,.65);
+  color:#bafaff;
+  backdrop-filter:blur(10px);
+}
+@media(max-width:680px){
+  .hero-visual{width:100%;max-width:420px;aspect-ratio:.95/1;margin-inline:auto;border-radius:24px}
+  .profile-frame{left:15%;width:70%;top:10%;height:80%}
+  .hero-visual .visual-caption{bottom:13px;font-size:8px}
+}
