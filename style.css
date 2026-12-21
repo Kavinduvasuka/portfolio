@@ -59,3 +59,13 @@ body:before{background:radial-gradient(ellipse at 5% 85%,#00dce933 0,transparent
 .page-loader{background:#10151d}.loader-mark span,.loader-count{color:var(--accent)}.loader-track span{background:var(--accent)}.scroll-progress{background:var(--accent);box-shadow:0 0 14px #00e5ef88}
 .pulse{background:var(--accent);box-shadow:0 0 14px var(--accent)}@keyframes pulse-glow{0%,100%{box-shadow:0 0 5px var(--accent)}50%{box-shadow:0 0 18px var(--accent)}}
 @media(max-width:680px){.navlinks{background:#151d27}.hero-visual{max-width:440px;aspect-ratio:1.05}.hero-visual:before{width:70%;height:70%}.hero-visual:after{width:66%;height:67%;left:17%;top:17%}}
+
+/* Personal portrait hero frame */
+.hero-visual{overflow:visible}
+.hero-visual:before{z-index:0}
+.hero-visual:after{display:none}
+.profile-frame{position:relative;z-index:2;width:64%;height:68%;display:grid;place-items:center;clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%);background:linear-gradient(145deg,#00f0f0,#00a9c2);filter:drop-shadow(0 0 18px #00e5efaa);transform:translateY(4%);overflow:hidden}
+.profile-photo{width:100%;height:100%;object-fit:cover;object-position:50% 24%;clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%);transform:scale(1.04);filter:contrast(1.03) saturate(.96)}
+.hero-visual .visual-grid,.hero-visual .visual-ring{z-index:1;pointer-events:none}
+.hero-visual .visual-caption,.hero-visual .visual-index{z-index:3}
+@media(max-width:680px){.profile-frame{width:68%;height:70%}.profile-photo{object-position:50% 23%}}
