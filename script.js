@@ -1,13 +1,222 @@
-// Edit this configuration with your real links before publishing.
-const profile = {email:'', linkedin:'', github:'https://github.com/Kavinduvasuka', resume:''};
+// Portfolio content configuration. Add real screenshots and links as you upload projects.
+const profile = {
+  github: "https://github.com/Kavinduvasuka",
+  email: "",
+  linkedin: "",
+  resume: ""
+};
+
 const projects = [
- {title:'FixFlow',category:'development',label:'Software / Academic group project',symbol:'FF.',tint:'#325d46',image:'',summary:'Garage and auto care management system.',role:'Project Manager & Full-Stack Developer',description:'Contributed to a garage management system covering customer records, vehicle registration, service bookings and appointment management. Coordinated team tasks, contributed to frontend and backend development, and supported integration and testing.',tech:'C# · ASP.NET Core Web API · SQL Server · JavaScript · HTML · CSS · Git',link:''},
- {title:'Nadanu Live Voting',category:'development',label:'Web application / Event technology',symbol:'VOTE.',tint:'#694a26',image:'',summary:'Responsive public voting and event control room.',role:'Web development and interface design',description:'Worked on a responsive event voting platform for solo singing, solo dancing and group dancing, with a retro visual identity, organizer control room, finalist management, live private tallies and controlled results publication. The implementation uses anonymous authentication, server-side vote validation and Cloudflare Turnstile.',tech:'JavaScript · HTML · CSS · Vite · Supabase · Cloudflare Turnstile · Git',link:'https://voting.nadanu.csoficbt.lk/',source:'https://github.com/Kavinduvasuka/nadanu-voting'},
- {title:'Nadanu 3.0 Branding',category:'design',label:'Graphic design / Event identity',symbol:'N3.',tint:'#783c47',image:'',summary:'Vintage-inspired event visuals and promotional assets.',role:'Graphic Designer & Digital Creator',description:'Created event graphics including posters, certificates, countdown content, stage visuals and winner announcements, using a consistent vintage-inspired identity across formats.',tech:'Adobe Photoshop · Visual design · Digital branding',link:''},
- {title:'Augmented Reality Experience',category:'development design',label:'Interactive experience / Event promotion',symbol:'AR.',tint:'#43427a',image:'',summary:'QR-linked interactive promotional experience.',role:'AR Experience Developer',description:'Developed a web-based augmented reality promotional experience as part of Nadanu 3.0, connecting printed event materials with interactive digital content through QR codes and MindAR image tracking. Separate experiences cover auditions, invitations and grand finale promotion.',tech:'MindAR · HTML · CSS · JavaScript · QR integration',link:'https://kavinduvasuka.github.io/nadanu-ar/',source:'https://github.com/Kavinduvasuka/nadanu-ar',demos:[{label:'Audition AR',url:'https://kavinduvasuka.github.io/nadanu-ar/auditions/'},{label:'Invitation AR',url:'https://kavinduvasuka.github.io/nadanu-ar/audition-invitation/'}]}
+  {
+    title: "FixFlow",
+    category: ["development"],
+    label: "SOFTWARE / ACADEMIC GROUP PROJECT",
+    symbol: "FF.",
+    tint: "#315b3d",
+    image: "",
+    summary: "A garage and auto care management system for customers, vehicles and service bookings.",
+    role: "Project Manager & Full-Stack Developer",
+    description: "An academic group project focused on organizing garage operations. The system covers customer management, vehicle registration, service bookings and appointments. My contribution included project coordination and full-stack development.",
+    tech: "C# · ASP.NET Core Web API · SQL Server · JavaScript · HTML · CSS · Git",
+    link: "",
+    source: ""
+  },
+  {
+    title: "CS Connect",
+    category: ["development"],
+    label: "WEB PLATFORM / SOCIETY MANAGEMENT",
+    symbol: "CS.",
+    tint: "#344e68",
+    image: "",
+    summary: "A digital platform concept for the ICBT Computing Society and its member activities.",
+    role: "Developer & Digital Creator",
+    description: "A society website and role-based portal project covering public information, membership workflows, events, attendance, creative approvals and finance-related features. Add a detailed breakdown of your implementation and responsibilities when preparing the case study.",
+    tech: "HTML · CSS · JavaScript · Supabase · Git · GitHub",
+    link: "",
+    source: ""
+  },
+  {
+    title: "Nadanu Live Voting",
+    category: ["development", "interactive"],
+    label: "WEB APPLICATION / EVENT TECHNOLOGY",
+    symbol: "VOTE.",
+    tint: "#694a26",
+    image: "",
+    summary: "A web-based event voting experience with organizer controls.",
+    role: "Web development and interface design",
+    description: "A responsive event voting platform created for Nadanu, with category-based voting and an organizer control experience. The public voting experience is available at the project link.",
+    tech: "JavaScript · HTML · CSS · Vite · Supabase · Cloudflare Turnstile · Git",
+    link: "https://voting.nadanu.csoficbt.lk/",
+    source: "https://github.com/Kavinduvasuka/nadanu-voting"
+  },
+  {
+    title: "Nadanu 3.0 Branding",
+    category: ["design"],
+    label: "GRAPHIC DESIGN / EVENT IDENTITY",
+    symbol: "N3.",
+    tint: "#783c47",
+    image: "",
+    summary: "Event visuals and promotional assets created for Nadanu 3.0.",
+    role: "Graphic Designer & Digital Creator",
+    description: "Creative work for event communications, including posters, invitations, certificates, countdown graphics and other digital promotional content. Add selected original artwork to the creative gallery when ready.",
+    tech: "Graphic design · Visual communication · Digital branding",
+    link: "",
+    source: ""
+  },
+  {
+    title: "Nadanu AR Experience",
+    category: ["development", "interactive"],
+    label: "INTERACTIVE EXPERIENCE / EVENT PROMOTION",
+    symbol: "AR.",
+    tint: "#43427a",
+    image: "",
+    summary: "A QR-linked web augmented reality experience for event promotion.",
+    role: "AR Experience Developer",
+    description: "A web-based augmented reality promotional experience connecting printed event materials with interactive digital content.",
+    tech: "MindAR · HTML · CSS · JavaScript · QR integration",
+    link: "https://kavinduvasuka.github.io/nadanu-ar/",
+    source: "https://github.com/Kavinduvasuka/nadanu-ar"
+  },
+  {
+    title: "Print Xpress",
+    category: ["development"],
+    label: "MOBILE APPLICATION",
+    symbol: "PX.",
+    tint: "#5a4931",
+    image: "",
+    summary: "A mobile application project.",
+    role: "Project contributor",
+    description: "A mobile app project. Add the application purpose, your exact responsibilities, technologies and screenshots when you upload the project materials.",
+    tech: "Technology details to be added",
+    link: "",
+    source: ""
+  },
+  {
+    title: "Shift Dynamics",
+    category: ["development"],
+    label: "MOBILE APPLICATION / DIGITAL PRODUCT",
+    symbol: "SD.",
+    tint: "#31535a",
+    image: "",
+    summary: "A digital product project with a mobile application.",
+    role: "Project contributor",
+    description: "A project with a mobile application. Add the product overview, your contribution, technical stack and visual evidence when the project files are ready.",
+    tech: "Technology details to be added",
+    link: "",
+    source: ""
+  }
 ];
-const grid=document.querySelector('#projects'),dialog=document.querySelector('#detail');
-function make(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt)el.textContent=txt;return el;}
-function render(filter='all'){grid.replaceChildren();projects.filter(p=>filter==='all'||p.category.split(' ').includes(filter)).forEach(p=>{const card=make('article','project'),preview=make('div','preview');preview.style.setProperty('--tint',p.tint);if(p.image){const img=make('img');img.src=p.image;img.alt=p.title+' project screenshot';img.loading='lazy';preview.append(img)}else{preview.append(make('span','symbol',p.symbol),make('span','label','PROJECT COVER · CONCEPT'))}const body=make('div','projectbody'),button=make('button','','View project ↗');button.addEventListener('click',()=>openProject(p));body.append(make('div','tag',p.label),make('h3','',p.title),make('p','',p.summary),button);card.append(preview,body);grid.append(card)})}
-function openProject(p){const content=document.querySelector('#detailcontent');content.replaceChildren(make('p','tag',p.label),make('h2','',p.title),make('h3','',p.role),make('p','detailtext',p.description),make('h3','','Tools & technologies'),make('p','detailtext',p.tech));if(p.image){const img=make('img','detailimg');img.src=p.image;img.alt=p.title+' screenshot';content.append(img)}if(p.link){const a=make('a','btn primary','Visit project ↗');a.href=p.link;a.target='_blank';a.rel='noopener noreferrer';content.append(a)}if(p.source){const a=make('a','btn','View source code ↗');a.href=p.source;a.target='_blank';a.rel='noopener noreferrer';content.append(a)}for(const demo of p.demos||[]){const a=make('a','btn',demo.label+' ↗');a.href=demo.url;a.target='_blank';a.rel='noopener noreferrer';content.append(a)}dialog.showModal()}
-document.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});render(b.dataset.filter)}));render();const menu=document.querySelector('#menu'),links=document.querySelector('#links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));const contact=document.querySelector('#contactlinks');for(const [key,label] of Object.entries({email:'Email me ↗',linkedin:'LinkedIn ↗',github:'GitHub ↗',resume:'Download CV ↓'})){if(!profile[key])continue;const a=make('a','btn'+(key==='email'?' primary':''),label);a.href=key==='email'?'mailto:'+profile[key]:profile[key];if(key==='resume')a.download='';else if(key!=='email'){a.target='_blank';a.rel='noopener noreferrer'}contact.append(a)}if(!profile.email&&!profile.linkedin)document.querySelector('#contactnote').textContent='Additional contact details will be added soon.';document.querySelector('#year').textContent=new Date().getFullYear();
+
+const grid = document.querySelector("#projects");
+const dialog = document.querySelector("#detail");
+const detailContent = document.querySelector("#detailcontent");
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function renderProjects(filter = "all") {
+  grid.replaceChildren();
+  const visible = projects.filter(project => filter === "all" || project.category.includes(filter));
+  if (!visible.length) {
+    grid.append(element("p", "empty-projects", "More projects in this category will be added soon."));
+    return;
+  }
+  visible.forEach(project => {
+    const card = element("article", "project-card");
+    const cover = element("div", "project-cover");
+    cover.style.setProperty("--tint", project.tint || "#35432e");
+    if (project.image) {
+      const image = element("img");
+      image.src = project.image;
+      image.alt = project.title + " project preview";
+      image.loading = "lazy";
+      cover.append(image);
+    } else {
+      cover.append(element("span", "cover-mark", project.symbol || "KV."));
+      cover.append(element("span", "cover-type", "PROJECT PREVIEW / IMAGE TO BE ADDED"));
+    }
+    const content = element("div", "project-content");
+    content.append(element("span", "project-type", project.label));
+    content.append(element("h3", "", project.title));
+    content.append(element("p", "", project.summary));
+    const button = element("button", "text-link", "Explore case study ↗");
+    button.type = "button";
+    button.addEventListener("click", () => openProject(project));
+    content.append(button);
+    card.append(cover, content);
+    grid.append(card);
+  });
+}
+
+function addExternalLink(container, label, url, primary = false) {
+  if (!url) return;
+  const link = element("a", "button" + (primary ? " button-primary" : ""), label);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  container.append(link);
+}
+
+function openProject(project) {
+  detailContent.replaceChildren();
+  detailContent.append(element("span", "dialog-tag", project.label));
+  detailContent.append(element("h2", "", project.title));
+  detailContent.append(element("h3", "", project.role));
+  detailContent.append(element("p", "", project.description));
+  detailContent.append(element("h3", "", "Technology & tools"));
+  detailContent.append(element("p", "dialog-tech", project.tech));
+  const actions = element("div", "dialog-actions");
+  addExternalLink(actions, "Visit project ↗", project.link, true);
+  addExternalLink(actions, "Source code ↗", project.source);
+  if (actions.childElementCount) detailContent.append(actions);
+  dialog.showModal();
+}
+
+document.querySelectorAll("[data-filter]").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll("[data-filter]").forEach(item => {
+      const selected = item === button;
+      item.classList.toggle("active", selected);
+      item.setAttribute("aria-pressed", String(selected));
+    });
+    renderProjects(button.dataset.filter);
+  });
+});
+
+document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", event => {
+  if (event.target === dialog) dialog.close();
+});
+
+const menu = document.querySelector("#menu");
+const navLinks = document.querySelector("#navlinks");
+menu.addEventListener("click", () => {
+  const expanded = navLinks.classList.toggle("open");
+  menu.setAttribute("aria-expanded", String(expanded));
+});
+navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+  navLinks.classList.remove("open");
+  menu.setAttribute("aria-expanded", "false");
+}));
+
+const contactLinks = document.querySelector("#contactlinks");
+if (profile.email) {
+  const email = element("a", "button button-primary", "Email me ↗");
+  email.href = "mailto:" + profile.email;
+  contactLinks.prepend(email);
+}
+if (profile.linkedin) addExternalLink(contactLinks, "LinkedIn ↗", profile.linkedin);
+if (profile.github) addExternalLink(contactLinks, "GitHub ↗", profile.github);
+if (profile.resume) {
+  const resume = element("a", "button", "Download CV ↓");
+  resume.href = profile.resume;
+  resume.setAttribute("download", "");
+  contactLinks.append(resume);
+}
+
+document.querySelector("#year").textContent = new Date().getFullYear();
+renderProjects();
