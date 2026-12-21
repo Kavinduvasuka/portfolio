@@ -220,3 +220,83 @@ if (profile.resume) {
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 renderProjects();
+
+// Progressive entrance animations, loading screen and scroll feedback.
+(function initPortfolioMotion(){
+  const loader = document.querySelector("#page-loader");
+  const counter = document.querySelector("#loader-count");
+  const progress = document.querySelector("#scroll-progress");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (loader && !reducedMotion) {
+    let value = 0;
+    const started = performance.now();
+    const duration = 1450;
+    const tick = now => {
+      const ratio = Math.min((now - started) / duration, 1);
+      value = Math.round((1 - Math.pow(1 - ratio, 3)) * 100);
+      if (counter) counter.textContent = String(value).padStart(2, "0");
+      if (ratio < 1) requestAnimationFrame(tick);
+      else {
+        window.setTimeout(() => {
+          loader.classList.add("is-done");
+          document.body.classList.remove("is-loading");
+          window.setTimeout(() => loader.remove(), 800);
+        }, 120);
+      }
+    };
+    requestAnimationFrame(tick);
+  } else {
+    loader?.remove();
+    document.body.classList.remove("is-loading");
+  }
+
+  const revealTargets = document.querySelectorAll(
+    ".section-label, .section h2, .about-copy, .education-card, .section-aside, .project-card, .design-placeholder, .design-categories, .skill-card, .experience-card, .contact-kicker, .contact-copy, .contact-actions"
+  );
+  revealTargets.forEach((node, index) => {
+    node.classList.add("reveal");
+    node.style.setProperty("--reveal-delay", (index % 4) * 75 + "ms");
+  });
+
+  if ("IntersectionObserver" in window && !reducedMotion) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.13, rootMargin: "0px 0px -35px 0px" });
+    revealTargets.forEach(node => observer.observe(node));
+  } else {
+    revealTargets.forEach(node => node.classList.add("is-visible"));
+  }
+
+  let scheduled = false;
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = max > 0 ? window.scrollY / max : 0;
+    if (progress) progress.style.width = (ratio * 100) + "%";
+    scheduled = false;
+  };
+  window.addEventListener("scroll", () => {
+    if (!scheduled) {
+      scheduled = true;
+      requestAnimationFrame(updateProgress);
+    }
+  }, { passive: true });
+  updateProgress();
+
+  // Stagger cards as projects are filtered or rendered dynamically.
+  const projectObserver = new MutationObserver(() => {
+    document.querySelectorAll(".project-card:not([data-motion-ready])").forEach((card, index) => {
+      card.dataset.motionReady = "true";
+      card.classList.add("reveal");
+      card.style.setProperty("--reveal-delay", (index * 85) + "ms");
+      requestAnimationFrame(() => card.classList.add("is-visible"));
+    });
+  });
+  const projectGrid = document.querySelector("#projects");
+  if (projectGrid) projectObserver.observe(projectGrid, { childList: true });
+})();
