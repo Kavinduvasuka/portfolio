@@ -1,1 +1,105 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Kavindu Vasuka — creative developer and designer portfolio"><title>Kavindu Vasuka | Creative Developer</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a class="brand" href="#home">KV<span>.</span></a><button id="menu" aria-expanded="false" aria-controls="links" aria-label="Toggle menu">Menu</button><div id="links"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact" class="navcta">Contact ↗</a></div></nav></header><main id="main"><section class="wrap hero" id="home"><div><p class="eyebrow"><span class="dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES</p><h1>Design meets<br> <em>technology.</em></h1><p class="intro">Hi, I'm Kavindu Vasuka — a computing student, creative developer and aspiring UI/UX designer based in Sri Lanka. I build digital experiences that connect people, design and technology.</p><div class="actions"><a class="btn primary" href="#work">Explore my work ↘</a><a class="btn" href="#contact">Get in touch ↗</a></div></div><div class="heroart" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div><div class="monogram">K<span>V</span></div><div class="artlabel">DESIGN / CODE / CREATE</div></div><div class="herofoot"><span>BASED IN SRI LANKA</span><span>SCROLL TO EXPLORE ↓</span></div></section><section class="wrap section" id="work"><p class="eyebrow">01 / SELECTED WORK</p><div class="sectionhead"><h2>Ideas into reality<span>.</span></h2><p>A selection of academic and event projects across software, digital experiences and visual design.</p></div><div class="filters" aria-label="Filter projects"><button class="active" data-filter="all" aria-pressed="true">All work</button><button data-filter="development" aria-pressed="false">Development</button><button data-filter="design" aria-pressed="false">Design</button></div><div class="projects" id="projects"></div></section><section class="wrap section about" id="about"><div><p class="eyebrow">02 / ABOUT ME</p><h2>Curious by nature.<br>Creative by choice<span>.</span></h2><p>I'm a Higher Diploma student in Computing and Software Engineering at ICBT Campus, studying towards a qualification from Cardiff Metropolitan University. My interests span software development, user interfaces and visual communication.</p><p>As Assistant Treasurer and Digital Creator of the Computing Society of ICBT, I've gained hands-on experience collaborating with teams, creating event visuals and supporting event operations.</p></div><div class="timeline"><h3>My journey</h3><article><small>2026 – PRESENT</small><h4>Certificate in Artificial Intelligence</h4><p>ICBT Campus</p></article><article><small>2025 – PRESENT</small><h4>Higher Diploma in Computing & Software Engineering</h4><p>ICBT Campus / Cardiff Metropolitan University</p></article><article><small>2025</small><h4>International Diploma in ICT · Level 03</h4><p>ICBT Campus</p></article><article><small>2025</small><h4>Certificate in Graphic Designing</h4></article></div></section><section class="wrap section" id="skills"><p class="eyebrow">03 / TOOLKIT</p><h2>What I work with<span>.</span></h2><div class="skillgrid"><article><span>01 / CODE</span><h3>Development</h3><p>HTML · CSS · JavaScript · C# · ASP.NET Core Web API · SQL Server · Git · Supabase</p></article><article><span>02 / CREATE</span><h3>Design</h3><p>UI design · Responsive layouts · Adobe Photoshop · Graphic design · Event branding</p></article><article><span>03 / COLLABORATE</span><h3>Professional skills</h3><p>Project coordination · Teamwork · Problem solving · Event management · Communication</p></article></div></section><section class="wrap section contact" id="contact"><p class="eyebrow">04 / CONTACT</p><h2>Let's build something<span>.</span></h2><p>I'm interested in internship opportunities in UI/UX, software development, web development and graphic design.</p><div id="contactlinks" class="actions"></div><p id="contactnote" class="muted"></p></section></main><footer class="wrap"><span>© <span id="year"></span> Kavindu Vasuka</span><a href="#home">Back to top ↑</a></footer><dialog id="detail"><button class="close" aria-label="Close project details">×</button><div id="detailcontent"></div></dialog></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d0b">
+  <meta name="description" content="Kavindu Vasuka — creative developer, UI/UX designer and digital creator building thoughtful digital experiences.">
+  <meta property="og:title" content="Kavindu Vasuka — Creative Developer">
+  <meta property="og:description" content="Technology, creativity and digital experiences. Explore selected work, qualifications and creative practice.">
+  <title>Kavindu Vasuka — Creative Developer & UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Kavindu Vasuka home">KV<span>.</span></a>
+    <button class="menu-toggle" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#work">Projects</a><a href="#creative">Designs</a><a href="#skills">Skills</a><a class="nav-contact" href="#contact">Let's talk ↗</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse"></span> CREATIVE DEVELOPER / UI & UX DESIGNER</p>
+      <p class="hero-kicker">Hello, I'm</p>
+      <h1>Kavindu<br><span>Vasuka.</span></h1>
+      <p class="hero-intro">I bring ideas to life through <strong>technology, design and creative problem-solving.</strong> Exploring the space where thoughtful interfaces meet useful digital experiences.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Get in touch ↗</a></div>
+      <div class="hero-meta"><span>BASED IN SRI LANKA</span><span>OPEN TO OPPORTUNITIES</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Kavindu Vasuka monogram artwork">
+      <div class="visual-grid"></div><div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+      <div class="hero-monogram">K<span>V</span></div><div class="visual-caption">DESIGN · DEVELOP · CREATE</div><span class="visual-index">PORTFOLIO / 2026</span>
+    </div>
+    <a class="scroll-cue" href="#about">SCROLL TO DISCOVER <span>↓</span></a>
+  </section>
+
+  <section class="section wrap" id="about">
+    <div class="section-label">01 / ABOUT</div>
+    <div class="about-layout">
+      <div><h2>Curious mind.<br>Creative <em>approach.</em></h2></div>
+      <div class="about-copy"><p class="lead">I'm a computing student and creative technologist interested in building digital products that look considered and work beautifully.</p><p>My work brings together software development, interface design and visual communication. I enjoy taking an idea from an early concept through design, development and refinement.</p><p>Alongside my studies, I contribute to the ICBT Computing Society as an Assistant Treasurer and Digital Creator, combining teamwork, creative production and project coordination.</p><div class="about-tags"><span>Problem solving</span><span>Creative thinking</span><span>Continuous learning</span></div></div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="education">
+    <div class="wrap">
+      <div class="section-top"><div><div class="section-label">02 / EDUCATION</div><h2>Learning is a<br><em>continuous process.</em></h2></div><p class="section-aside">Academic foundations and professional learning that continue to shape my technical and creative journey.</p></div>
+      <div class="education-grid">
+        <article class="education-card featured"><span class="card-index">CURRENT STUDY / 01</span><span class="status">IN PROGRESS</span><h3>Higher Diploma in Computing and Software Engineering</h3><p>ICBT Campus · Cardiff Metropolitan University</p><span class="education-date">2025 — PRESENT</span></article>
+        <article class="education-card"><span class="card-index">CURRENT STUDY / 02</span><span class="status">IN PROGRESS</span><h3>Certificate in Artificial Intelligence</h3><p>ICBT Campus, Colombo</p><span class="education-date">2026 — PRESENT</span></article>
+        <article class="education-card"><span class="card-index">DIPLOMA / 03</span><h3>International Diploma in ICT · Level 03</h3><p>ICBT Campus</p><span class="education-date">2025</span></article>
+        <article class="education-card"><span class="card-index">CERTIFICATE / 04</span><h3>Certificate in Graphic Designing</h3><p>Graphic design studies</p><span class="education-date">2025</span></article>
+        <article class="education-card"><span class="card-index">SCHOOL EDUCATION / 05</span><h3>G.C.E. Ordinary Level</h3><p>Taxila Central College, Horana · 8 A passes and 1 B pass</p><span class="education-date">2023 EXAMINATION</span></article>
+      </div>
+      <p class="note">Certificate scans and verification links can be added when available.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="work">
+    <div class="section-top"><div><div class="section-label">03 / SELECTED PROJECTS</div><h2>Built with purpose.<br><em>Made to matter.</em></h2></div><p class="section-aside">A growing collection of software, web and interactive projects. Open a project to explore its purpose, role and technology.</p></div>
+    <div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="development" aria-pressed="false">Development</button><button class="filter" data-filter="interactive" aria-pressed="false">Interactive</button><button class="filter" data-filter="design" aria-pressed="false">Design</button></div>
+    <div class="project-grid" id="projects" aria-live="polite"></div>
+    <div class="section-foot"><span>MORE PROJECTS WILL BE ADDED</span><a href="https://github.com/Kavinduvasuka" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></div>
+  </section>
+
+  <section class="section creative-section" id="creative">
+    <div class="wrap">
+      <div class="section-top"><div><div class="section-label">04 / CREATIVE STUDIO</div><h2>Visual ideas.<br><em>Real expression.</em></h2></div><p class="section-aside">Graphic design, event identities and digital content. This gallery is ready for your original artwork and campaign visuals.</p></div>
+      <div class="design-categories"><span>01 / EVENT BRANDING</span><span>02 / POSTER DESIGN</span><span>03 / SOCIAL MEDIA</span><span>04 / DIGITAL CAMPAIGNS</span><span>05 / UI & UX</span></div>
+      <div class="design-grid" id="designs">
+        <div class="design-placeholder design-wide"><span>YOUR CREATIVE WORK</span><strong>Event branding<br>& visual identity</strong><small>ADD YOUR DESIGN IMAGE</small></div>
+        <div class="design-placeholder"><span>GRAPHIC DESIGN</span><strong>Posters &<br>promotional art</strong><small>ADD YOUR DESIGN IMAGE</small></div>
+        <div class="design-placeholder"><span>DIGITAL CREATIVE</span><strong>Social media<br>campaigns</strong><small>ADD YOUR DESIGN IMAGE</small></div>
+      </div>
+      <p class="note">Temporary gallery layouts — replace these with your own designs in the assets folder.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="skills">
+    <div class="section-label">05 / CAPABILITIES</div><h2>Tools are useful.<br><em>Thinking matters.</em></h2>
+    <div class="skills-grid">
+      <article class="skill-card"><span class="skill-number">01</span><h3>Development</h3><p>HTML · CSS · JavaScript · C# · ASP.NET Core Web API · SQL Server</p><div class="skill-line"></div></article>
+      <article class="skill-card"><span class="skill-number">02</span><h3>Platforms & tools</h3><p>Git · GitHub · Supabase · REST APIs · Visual Studio · VS Code</p><div class="skill-line"></div></article>
+      <article class="skill-card"><span class="skill-number">03</span><h3>Design & creative</h3><p>Graphic design · UI/UX concepts · Visual storytelling · Event branding · Adobe Photoshop</p><div class="skill-line"></div></article>
+      <article class="skill-card"><span class="skill-number">04</span><h3>Professional</h3><p>Project coordination · Team collaboration · Communication · Problem solving · Creative thinking</p><div class="skill-line"></div></article>
+    </div>
+    <p class="note">Skills represent areas of study and practical experience; project case studies will show the specific tools used.</p>
+  </section>
+
+  <section class="section section-soft" id="experience"><div class="wrap experience-layout"><div><div class="section-label">06 / EXPERIENCE & LEADERSHIP</div><h2>Learning by<br><em>contributing.</em></h2></div><article class="experience-card"><span class="card-index">ICBT COMPUTING SOCIETY</span><h3>Assistant Treasurer & Digital Creator</h3><p>Contributing to society activities through creative digital content and financial administration, while collaborating with fellow members on events and initiatives.</p><div class="experience-tags"><span>Creative production</span><span>Team collaboration</span><span>Coordination</span></div></article></div></section>
+
+  <section class="section wrap contact-section" id="contact"><div class="section-label">07 / CONTACT</div><p class="contact-kicker">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br><em>something meaningful.</em></h2><p class="contact-copy">I'm open to conversations about internships, junior opportunities, creative collaborations and interesting projects.</p><div class="contact-actions" id="contactlinks"><a class="button button-primary" href="https://github.com/Kavinduvasuka" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><p class="note" id="contactnote">Email and professional links can be added when you're ready.</p></section>
+</main>
+<footer class="footer wrap"><a class="brand" href="#home">KV<span>.</span></a><span>© <span id="year"></span> KAVINDU VASUKA · DESIGNED & DEVELOPED WITH INTENTION</span><a href="#home">BACK TO TOP ↑</a></footer>
+<dialog id="detail" class="project-dialog"><button class="dialog-close" aria-label="Close project details">×</button><div id="detailcontent"></div></dialog>
+</body>
+</html>
