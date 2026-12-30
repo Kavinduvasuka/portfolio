@@ -1,0 +1,33 @@
+/* Dark "tech" theme: the default. The light button brings back the original colors. */
+:root:not([data-light]){color-scheme:dark;--bg:#070a18;--surface:#10152b;--panel:#10152b;--line:#263056;--text:#eef1ff;--muted:#a3adcf;--accent:#8b7cff;--soft:#1b1f45}
+:root:not([data-light]) body{background:var(--bg)}
+:root:not([data-light]) body:before{background:radial-gradient(ellipse at 10% 5%,#2a1d6b88,transparent 45%),radial-gradient(ellipse at 90% 55%,#06516088,transparent 42%),var(--bg)}
+:root:not([data-light]) .site-header{background:#070a18cc;border-color:var(--line)}
+:root:not([data-light]) :is(.section,.section-soft,.creative-section){background:transparent}
+:root:not([data-light]) :is(.education-card,.skill-card,.experience-card,.project-card,.design-placeholder,.project-dialog){background:#10152bcc;border-color:var(--line);color:var(--text)}
+:root:not([data-light]) :is(.navlinks a,.hero-meta,.nav-contact){color:var(--muted)}
+:root:not([data-light]) :is(.button-quiet,.filter,.menu-toggle,.dialog-close,.status,.about-tags span,.experience-tags span){background:var(--soft);color:var(--text);border-color:var(--line)}
+:root:not([data-light]) :is(.button-primary,.filter.active){background:linear-gradient(100deg,#6d5dfc,#0891b2);color:#fff}
+:root:not([data-light]) .text-link{color:#b7adff}
+@media(max-width:800px){:root:not([data-light]) .navlinks{background:#0b1022}}
+
+#tech-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.theme-btn{border:1px solid var(--line);background:transparent;border-radius:99px;padding:6px 14px;font-size:12px;margin-left:auto;margin-right:12px}
+.hero h1 span{background:linear-gradient(90deg,#8b7cff,#22d3ee,#8b7cff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200%}}
+.typed{font:500 18px var(--mono);color:#22a6c4;min-height:1.8em;margin:0 0 14px}
+.typed:after{content:"_";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.profile-frame{filter:drop-shadow(0 0 35px #7565ff66)}
+.ring-a{animation:spin 24s linear infinite}.ring-b{animation:spin 16s linear infinite reverse}
+@keyframes spin{to{rotate:360deg}}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;white-space:nowrap;font:500 14px var(--mono);color:var(--muted)}
+.marquee div{display:inline-block;animation:slide 30s linear infinite}
+.marquee span{margin:0 26px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.tilt{position:relative}
+.tilt.hot{transform:perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .1s;background-image:radial-gradient(280px at var(--mx) var(--my),#7c6cff33,transparent 70%)!important}
+.navlinks a.current{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){.hero h1 span,.ring-a,.ring-b,.marquee div,.typed:after{animation:none}}
+
+.design-placeholder img{width:100%;height:100%;object-fit:contain}
