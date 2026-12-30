@@ -37,7 +37,7 @@
   }
 
   // Scrolling tech strip
-  const tech = ["C#", "Java", "JavaScript", "React", "ASP.NET Core", "SQL Server", "Supabase", "Git", "Photoshop", "MindAR"];
+  const tech = ["C#", "Java", "JavaScript", "React", "ASP.NET Core", "SQL Server", "Supabase", "Git", "Photoshop", "MindAR","Figma"];
   const strip = document.createElement("div");
   strip.className = "marquee";
   strip.setAttribute("aria-hidden", "true");
