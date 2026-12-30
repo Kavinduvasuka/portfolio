@@ -3,7 +3,7 @@ const profile = {
   github: "https://github.com/Kavinduvasuka",
   email: "kavinduvasuka@gmail.com",
   linkedin: "",
-  resume: ""
+  resume: "assests/Kavindu_Vasuka_Resume.pdf"
 };
 
 const projects = [
